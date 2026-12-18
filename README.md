@@ -5,7 +5,9 @@ You face Captain Brine across a deep-sea table: 20 life each, a five-card
 hand, and 3 energy a turn to spend on beasts that bite, shield, heal and
 draw. Chain two cards of one suit — Tide ≋, Fang ▼, Shell ⬟ — to trigger a
 combo surge, throw a card overboard for emergency energy, and bank unspent
-energy as shield. Brine telegraphs his intent every turn, so every hand is
+energy as shield (walls crumble by half each dawn, and the rising tide
+grants a fourth energy from turn 4, a fifth from turn 7). Brine telegraphs
+his intent every turn, so every hand is
 a decision: race him, wall up, or dig for the combo.
 
 ## Play
