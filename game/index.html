@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tide Duel 潮汐对决 — a sea-beast card battler</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <div id="sea">
+    <div class="caustic c1"></div>
+    <div class="caustic c2"></div>
+    <div class="caustic c3"></div>
+    <div id="bubbles"></div>
+    <div id="felt"></div>
+  </div>
+
+  <!-- opponent zone -->
+  <section id="foe-zone">
+    <div class="captain" id="foe-captain"></div>
+    <div id="foe-hand" class="hand foe"></div>
+    <div class="pile-box" id="foe-piles"></div>
+  </section>
+
+  <!-- middle table -->
+  <section id="table-zone">
+    <div id="foe-played" class="played-row"></div>
+    <div id="versus">
+      <div id="vs-badge">VS</div>
+      <div id="turn-chip">TURN 1</div>
+    </div>
+    <div id="you-played" class="played-row"></div>
+    <div id="combo-rail"></div>
+    <div id="toast"></div>
+    <div id="banner"></div>
+    <div id="floaters"></div>
+  </section>
+
+  <!-- player zone -->
+  <section id="you-zone">
+    <div class="captain" id="you-captain"></div>
+    <div id="you-hand" class="hand you"></div>
+    <div id="controls">
+      <button id="end-turn" type="button">END TURN<span>结束回合 · Space</span></button>
+      <button id="discard-btn" type="button">DISCARD → +1⚡<span>弃牌换能量 · D</span></button>
+      <div class="pile-box" id="you-piles"></div>
+      <button id="mute-btn" type="button" title="Sound on/off">♪</button>
+    </div>
+  </section>
+
+  <!-- title overlay -->
+  <div id="title-screen" class="overlay">
+    <div class="title-creatures" id="title-creatures"></div>
+    <h1 id="game-title">TIDE&nbsp;DUEL</h1>
+    <div id="game-subtitle">潮 汐 对 决</div>
+    <p id="title-rules">Outplay Captain Brine with a hand of sea beasts — spend 3 energy a turn,
+      chain matching suits for combo surges, and sink his 20 life before he sinks yours.</p>
+    <div id="suit-legend"></div>
+    <button id="start-btn" type="button">⚔&nbsp; START DUEL &nbsp;开始对决</button>
+    <p id="title-keys">Click a card to play it · keys 1–7 play · D discards for energy · Space ends turn</p>
+  </div>
+
+  <!-- end overlay -->
+  <div id="end-screen" class="overlay hidden">
+    <div id="end-creature"></div>
+    <h1 id="end-title">VICTORY</h1>
+    <div id="end-subtitle">胜利</div>
+    <p id="end-line"></p>
+    <div id="end-stats"></div>
+    <button id="again-btn" type="button">↻&nbsp; PLAY AGAIN &nbsp;再来一局</button>
+  </div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
